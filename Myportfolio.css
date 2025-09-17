@@ -1,0 +1,124 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 12);
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    color: Wheat;
+    background-color: black;
+    padding: 20px;
+    cursor: pointer;
+    margin-bottom: 60px;
+}
+.nav-left{A
+    margin-left: 100px;
+}
+.nav-right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 600px;
+}
+
+button{
+    border-radius: 10px;
+    width: 80px;
+    height: 30px;
+    background-color: wheat;
+    border: none;
+    cursor: pointer;
+}
+.textimage{
+    display: flex;
+    gap: 200px;
+}
+.text {
+    margin-left: 150px;
+}
+.vicky {
+    color: wheat;
+}
+.box-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.image5{
+    background-image: url(Images/IMG-20250719-WA0062.jpg);
+}
+.button{
+    border-radius: 20px;
+    width: 100px;
+    height: 40px;
+    background-color: wheat;
+    border: none;
+    cursor: pointer;
+}
+.do {
+    margin-left: 500px;
+    font-weight: bold;
+    font-size: 40px;
+    color: wheat;
+}
+.icons{
+    display: flex;
+    gap: 40px;
+    margin-left: 650px;
+}
+.span {
+    margin-top: 15px;
+    margin-left: -2%;
+}
+.html{
+    display: flex;
+    margin-left: 650px;
+    gap: 20px;
+    margin-top: -2%;
+}
+.Works {
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 620px;
+    margin-bottom: 20px;
+    color: wheat;
+}
+.imagebox {
+    display: flex;
+}
+.screenshot-box{
+   display: flex;
+   gap: 15px;
+   margin-left: 400px;
+}
+.con{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 100px;
+    margin-top: 20px;
+    color: wheat;
+    margin-bottom: 20px;
+}
+.social {
+    display: flex;
+    gap: 150px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+}
+.num{
+    display: flex;
+    gap: 80px;
+    margin-left: 100px;
+    cursor: pointer;
+}
+.num :hover{
+    text-decoration: underline;
+}

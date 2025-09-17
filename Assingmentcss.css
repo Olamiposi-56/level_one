@@ -1,0 +1,37 @@
+body {
+    background-color: white;
+}
+span{
+    background: linear-gradient(90deg,#0c47a7,#7d069b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.image-row  {
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    background-position: center;
+    background-size: cover;
+    display: inline-flex;
+}
+.image1 {
+    background-image: url("Images/Image_fx\ \(5\).jpg");
+}
+.image2 {
+    background-image: url("Images/Image_fx\ \(6\).jpg");
+}
+.image3 {
+    background-image: url("Images/Image_fx\ \(7\).jpg");
+}
+.image4 {
+    background-image: url("Images/Image_fx\ \(8\).jpg");
+}
+.image5 {
+    background-image: url("Images/Image_fx\ \(1\).jpg");
+}
+.image6 {
+    background-image: url("Images/Image_fx\ \(2\).jpg");
+}
+.image7 {
+    background-image: url("Images/Image_fx\ \(9\).jpg");
+}

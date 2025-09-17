@@ -1,0 +1,212 @@
+.container {
+    display: flex;
+    gap: 200px;
+}
+body {
+    background-color: black;
+}
+.box {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 400px;
+    height: 45px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+.inner-box {
+    background-color: rgba(255, 255, 255, 0.014);
+    width: 53px;
+    height: 30px;
+    margin-left: 300px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+    padding: 0px 5px;
+}
+.inner-box2 {
+    background-color: gold;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+    margin-left: 2px;
+    margin: 2px;
+    align-items: center;
+}
+.box-max {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 400px;
+    height: 390px;
+    border-radius: 15px;
+    margin-top: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+}
+.box-min {
+    display: flex;
+    gap: 300px;
+}
+.box-min1 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 200px;
+    height: 30px;
+    margin-left: 20px;
+    border-radius: 20px;
+    margin: 0px 0px 10px 10px;
+}
+.box-min2 {
+    background-color: gold;
+    width: 600px;
+    height: 26px;
+    border-radius: 20px;
+    margin: 0px 10px 10px 0px;
+   color: black;
+   text-align: center;
+}
+.buttons {
+    display: flex;
+    gap: 2px;
+}
+.button1 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 50px;
+    height: 25px;
+    color: white;
+    margin: 5px 0px 0px 50px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.button2 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 70px;
+    height: 40px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.button3 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 55px;
+    height: 20px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.button4 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 55px;
+    height: 20px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.buttons-0 {
+    display: flex;
+    gap: 5px;
+    margin-left: 50px;
+}
+.buttons-1 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 65px;
+    height: 27px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.buttons-2 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 65px;
+    height: 27px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+.buttons-3 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 90px;
+    height: 27px;
+    color:  rgba(255, 255, 255, 0.404);
+    margin: 5px 0px 0px 5px;
+    padding: 0px 5px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.box2 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 400px;
+    height: 180px;
+    border-radius: 15px;
+    margin-top: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+}
+.outer-boxmax {
+    display: flex;
+    gap: 100px;
+}
+.outer-box1 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 360px;
+    height: 35px;
+    border-radius: 5px;
+    margin-top: 7px;
+    margin-left: 20px;
+}
+.outer-box2 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 250px;
+    height: 40px;
+    border-radius: 4px;
+    margin-top: 2px;
+    margin-left: 20px;
+    color: white;
+}
+.outer-box3 {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 270px;
+    height: 40px;
+    border-radius: 4px;
+    margin-top: 2px;
+    margin-right: 20px;
+    color: white;
+}
+.image-row {
+    width: 400px;
+    height: 320px;
+    border-radius: 18px;
+    background-size: cover;
+    display: inline-block;
+    background-position: center;
+}
+.image1 {
+    background-image: url("Images/Image_fx\ \(1\).jpg");
+}
+.image2 {
+    background-image: url("Images/Image_fx\ \(2\).jpg");
+}
+.image3 {
+    background-image: url("Images/Image_fx\ \(3\).jpg");
+}
+.image4 {
+    background-image: url("Images/Image_fx\ \(4\).jpg");
+}
+.container3 {
+    display: flex;
+    gap: 2px;
+    justify-content: space-around;
+}
+.container4 {
+    display: flex;
+    gap: 2px;
+}
